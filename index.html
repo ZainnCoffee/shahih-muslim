@@ -71,6 +71,10 @@
       <option value="bab-musafir">Bab Kitab Shalat Musafir dan Qasharnya</option>
       </optgroup>
       <optgroup label="Mukhtashar Al-Mundziri">
+      <option value="mshiyam">Hadis Kitab Puasa (Mukhtashar)</option>
+      <option value="bab-mshiyam">Bab Kitab Puasa (Mukhtashar)</option>
+      <option value="mitikaf">Hadis Kitab I'tikaf (Mukhtashar)</option>
+      <option value="bab-mitikaf">Bab Kitab I'tikaf (Mukhtashar)</option>
       <option value="mhaji">Hadis Kitab Haji (Mukhtashar)</option>
       <option value="bab-mhaji">Bab Kitab Haji (Mukhtashar)</option>
       <option value="mnikah">Hadis Kitab Nikah (Mukhtashar)</option>
@@ -103,6 +107,8 @@
   </div>
   <h3 class="dgh">Mukhtashar Shahih Muslim · Al-Mundziri <small>(kitab ringkasan, terpisah)</small></h3>
   <div class="doors dx">
+    <a class="door" href="#kitab-shiyam-mukhtashar"><b>كتاب الصيام</b><span>KITAB PUASA</span><small>51 bab · Hadis 571–630</small></a>
+    <a class="door" href="#kitab-itikaf-mukhtashar"><b>كتاب الاعتكاف</b><span>KITAB I'TIKAF</span><small>9 bab · Hadis 631–638</small></a>
     <a class="door" href="#kitab-haji-mukhtashar"><b>كتاب الحج</b><span>KITAB HAJI</span><small>113 bab · Hadis 639–793</small></a>
     <a class="door" href="#kitab-nikah-mukhtashar"><b>كتاب النكاح</b><span>KITAB NIKAH</span><small>39 bab · Hadis 794–847</small></a>
   </div>
@@ -117,7 +123,7 @@
 <div class="zm" id="zm"><div class="ph"><b>Matan Arab (geser untuk membaca)</b><span><button class="btn" type="button" id="zmm">−</button> <button class="btn" type="button" id="zmp">+</button> <button class="btn" type="button" id="zmc">Tutup</button></span></div><div class="sc" id="zsc"><img id="zimg" alt="Matan Arab diperbesar"></div></div>
 <div class="ov" id="tocOv"><div class="panel" role="dialog" aria-label="Daftar Isi">
   <div class="ph"><b>Daftar Isi</b><button class="btn" data-close type="button">Tutup</button></div>
-  <div class="tabs"><span class="tl">Shahih Muslim</span><button id="tM" type="button">Muqaddimah</button><button id="tI" class="on" type="button">Kitabul Iman</button><button id="tT" type="button">Thaharah</button><button id="tH" type="button">Haidh</button><button id="tS" type="button">Shalat</button><button id="tA" type="button">Masjid</button><button id="tQ" type="button">Musafir</button></div><div class="tabs tx"><span class="tl">Mukhtashar</span><button id="tJ" type="button">Kitab Haji</button><button id="tK" type="button">Kitab Nikah</button></div>
+  <div class="tabs"><span class="tl">Shahih Muslim</span><button id="tM" type="button">Muqaddimah</button><button id="tI" class="on" type="button">Kitabul Iman</button><button id="tT" type="button">Thaharah</button><button id="tH" type="button">Haidh</button><button id="tS" type="button">Shalat</button><button id="tA" type="button">Masjid</button><button id="tQ" type="button">Musafir</button></div><div class="tabs tx"><span class="tl">Mukhtashar</span><button id="tP" type="button">Kitab Puasa</button><button id="tE" type="button">Kitab I'tikaf</button><button id="tJ" type="button">Kitab Haji</button><button id="tK" type="button">Kitab Nikah</button></div>
   <div class="toc" id="toc"></div>
   <div class="set">Ukuran teks <button type="button" id="fsm" aria-label="Perkecil">A−</button><button type="button" id="fsp" aria-label="Perbesar">A+</button></div>
 </div></div>
@@ -140,7 +146,7 @@
 <script>window.EMB={data:window.__SM.d,img:window.__SM.img};window.EMBS=window.__SM.s;</script><script>
 {
 const R=document.getElementById('R'),H=document.getElementById('H');
-const isR=h=>/^(awal|muqaddimah|kitabul-iman|kitab-nikah-mukhtashar|mnikah-\d+(-\d+)?|bab-mnikah-\d+(-\d+)?|kitab-haji-mukhtashar|mhaji-\d+(-\d+)?|bab-mhaji-\d+(-\d+)?|kitab-masajid|masajid-\d+(-\d+)?|bab-masajid-\d+(-\d+)?|kitab-shalat|shalat-\d+(-\d+)?|bab-shalat-\d+(-\d+)?|kitab-musafir|musafir-\d+(-\d+)?|bab-musafir-\d+(-\d+)?|kitab-haidh|haidh-\d+(-\d+)?|bab-haidh-\d+(-\d+)?|kitab-thaharah|thaharah-\d+(-\d+)?|bab-thaharah-\d+(-\d+)?|iman-\d+(-\d+)?|muqaddimah-\d+(-\d+)?|bab-iman-\d+(-\d+)?|bab-muqaddimah-\d+(-\d+)?|r\d+|kitab-lian|lian-\d+)$/.test(h);
+const isR=h=>/^(awal|muqaddimah|kitabul-iman|kitab-nikah-mukhtashar|kitab-shiyam-mukhtashar|kitab-itikaf-mukhtashar|mshiyam-\d+(-\d+)?|bab-mshiyam-\d+(-\d+)?|mitikaf-\d+(-\d+)?|bab-mitikaf-\d+(-\d+)?|mnikah-\d+(-\d+)?|bab-mnikah-\d+(-\d+)?|kitab-haji-mukhtashar|mhaji-\d+(-\d+)?|bab-mhaji-\d+(-\d+)?|kitab-masajid|masajid-\d+(-\d+)?|bab-masajid-\d+(-\d+)?|kitab-shalat|shalat-\d+(-\d+)?|bab-shalat-\d+(-\d+)?|kitab-musafir|musafir-\d+(-\d+)?|bab-musafir-\d+(-\d+)?|kitab-haidh|haidh-\d+(-\d+)?|bab-haidh-\d+(-\d+)?|kitab-thaharah|thaharah-\d+(-\d+)?|bab-thaharah-\d+(-\d+)?|iman-\d+(-\d+)?|muqaddimah-\d+(-\d+)?|bab-iman-\d+(-\d+)?|bab-muqaddimah-\d+(-\d+)?|r\d+|kitab-lian|lian-\d+)$/.test(h);
 let cur=null;
 function sw(){const h=decodeURIComponent(location.hash.slice(1));const r=isR(h);if(r===cur)return;cur=r;R.hidden=!r;H.hidden=r;document.title=r?'Shahih Muslim: Muqaddimah dan Kitabul Iman':'Shahih Muslim: Peta Kitab dan Bab';if(!r)window.scrollTo(0,0);if(h==='kitab-lian'||h.startsWith('lian-'))requestAnimationFrame(()=>document.getElementById(h)?.scrollIntoView({block:'start'}))}
 window.addEventListener('hashchange',sw);sw();
@@ -154,7 +160,7 @@ const strip=s=>String(s??"").replace(/[ً-ْٰـ]/g,"").replace(/[أإآ]/g,"ا"
 const PAL=["#1f4a44","#a95f22","#2f5d8a","#7a3b52","#4d6b2f","#8a6a1f","#3e4f7a","#6b4a2f"];
 const BOOK={M:{key:"muslim",id:1727,name:"Shahih Muslim",unit:"kitab"},X:{key:"mukhtashar",id:17616,name:"Mukhtashar Al-Mundziri",unit:"kitab"}};
 let S=null,tab="M";
-const READ={"muslim:0":"#muqaddimah","muslim:1":"#kitabul-iman","muslim:2":"#kitab-thaharah","muslim:3":"#kitab-haidh","muslim:4":"#kitab-shalat","muslim:5":"#kitab-masajid","muslim:6":"#kitab-musafir","muslim:19":"#kitab-lian","mukhtashar:10":"#kitab-haji-mukhtashar","mukhtashar:11":"#kitab-nikah-mukhtashar"};
+const READ={"muslim:0":"#muqaddimah","muslim:1":"#kitabul-iman","muslim:2":"#kitab-thaharah","muslim:3":"#kitab-haidh","muslim:4":"#kitab-shalat","muslim:5":"#kitab-masajid","muslim:6":"#kitab-musafir","muslim:19":"#kitab-lian","mukhtashar:8":"#kitab-shiyam-mukhtashar","mukhtashar:9":"#kitab-itikaf-mukhtashar","mukhtashar:10":"#kitab-haji-mukhtashar","mukhtashar:11":"#kitab-nikah-mukhtashar"};
 function babLink(src,k,b){
   if(src==="muslim"&&k.order===19&&b.no)return "#lian-"+b.no;
   if(src==="muslim"&&k.order===5&&b.no)return "#bab-masajid-"+b.no;
@@ -162,6 +168,8 @@ function babLink(src,k,b){
   if(src==="muslim"&&k.order===4&&b.no)return "#bab-shalat-"+b.no;
   if(src==="muslim"&&k.order===1&&b.no)return "#bab-iman-"+b.no;
   if(src==="mukhtashar"&&k.order===11&&b.no)return "#bab-mnikah-"+b.no;
+  if(src==="mukhtashar"&&k.order===8&&b.no)return "#bab-mshiyam-"+b.no;
+  if(src==="mukhtashar"&&k.order===9&&b.no)return "#bab-mitikaf-"+b.no;
   if(src==="mukhtashar"&&k.order===10&&b.no)return "#bab-mhaji-"+b.no;
   if(src==="muslim"&&k.order===3&&b.no)return "#bab-haidh-"+b.no;
   if(src==="muslim"&&k.order===2&&b.no)return "#bab-thaharah-"+b.no;
@@ -241,10 +249,10 @@ boot();
 {
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const IMG={};let D=[];const babInfo={M:[],I:[],T:[],H:[],S:[],A:[],Q:[],J:[],K:[]};const ids={};
-const secName={M:"Muqaddimah",I:"Kitabul Iman",T:"Kitab Thaharah",H:"Kitab Al-Haidh",S:"Kitab Ash-Shalat",A:"Kitab Masjid dan Tempat-tempat Salat",Q:"Kitab Shalat Musafir dan Qasharnya",J:"Kitab Haji",K:"Kitab Nikah"};
-const PFX={M:"muqaddimah",I:"iman",T:"thaharah",H:"haidh",S:"shalat",A:"masajid",Q:"musafir",J:"mhaji",K:"mnikah"};
-const BANNER={M:`<section class="banner" id="muqaddimah"><p class="ar">مقدمة صحيح مسلم</p><h2>MUQADDIMAH</h2><p>Pengantar Imam Muslim rahimahullah dan enam bab pembuka</p></section>`,I:`<section class="banner" id="kitabul-iman"><p class="ar">كتاب الإيمان</p><h2>KITABUL IMAN</h2><p>Bab 1 sampai Bab 96 · Hadis 1 - (8) sampai 380 - (222)</p></section>`,T:`<section class="banner" id="kitab-thaharah"><p class="ar">كتاب الطهارة</p><h2>KITAB THAHARAH</h2><p>Bab 1 sampai Bab 34 · Hadis 1 - (223) sampai 111 - (292)</p></section>`,H:`<section class="banner" id="kitab-haidh"><p class="ar">كتاب الحيض</p><h2>KITAB AL-HAIDH</h2><p>Bab 1 sampai Bab 33 · Hadis 1 - (293) sampai 126 - (376)</p></section>`,S:`<section class="banner" id="kitab-shalat"><p class="ar">كتاب الصلاة</p><h2>KITAB ASH-SHALAT</h2><p>Bab 1 sampai Bab 52 · Hadis 1 - (377) sampai 285 - (519)</p></section>`,A:`<section class="banner" id="kitab-masajid"><p class="ar">كتاب المساجد ومواضع الصلاة</p><h2>KITAB MASJID DAN TEMPAT-TEMPAT SALAT</h2><p>Bab 1–55 · Hadis 1–316 · Abdul Baqi 520–684</p></section>`,Q:`<section class="banner" id="kitab-musafir"><p class="ar">كتاب صلاة المسافرين وقصرها</p><h2>KITAB SHALAT MUSAFIR DAN QASHARNYA</h2><p>57 bab · 312 nomor internal.</p><p class="notice">Bab 32 di sumber tampil sebagai judul tanpa riwayat tersendiri. Label 794 juga muncul pada nomor internal 241, yang isi dan syarahnya termasuk rangkaian hadits 795. Pada nomor internal 275–279, teks Shamela mencetak label 722 sementara Al-Minhaj memberi tanda [822]; keduanya dicatat sesuai sumber. Seluruh bab sudah dimasukkan. Label matan 722 pada nomor internal 275–279 berbeda dari tanda Al-Minhaj [822] dan dipertahankan sesuai sumber.</p></section>`,J:`<section class="banner" id="kitab-haji-mukhtashar"><p class="ar">كتاب الحج</p><h2>KITAB HAJI</h2><p>Mukhtashar Shahih Muslim, Al-Mundziri (tahqiq Al-Albani) · 113 bab · Hadis 639–793</p></section>`,K:`<section class="banner" id="kitab-nikah-mukhtashar"><p class="ar">كتاب النكاح</p><h2>KITAB NIKAH</h2><p>Mukhtashar Shahih Muslim, Al-Mundziri (tahqiq Al-Albani) · 39 bab · Hadis 794–847</p></section>`};
+const IMG={};let D=[];const babInfo={M:[],I:[],T:[],H:[],S:[],A:[],Q:[],J:[],K:[],P:[],E:[]};const ids={};
+const secName={M:"Muqaddimah",I:"Kitabul Iman",T:"Kitab Thaharah",H:"Kitab Al-Haidh",S:"Kitab Ash-Shalat",A:"Kitab Masjid dan Tempat-tempat Salat",Q:"Kitab Shalat Musafir dan Qasharnya",J:"Kitab Haji",K:"Kitab Nikah",P:"Kitab Puasa",E:"Kitab I'tikaf"};
+const PFX={M:"muqaddimah",I:"iman",T:"thaharah",H:"haidh",S:"shalat",A:"masajid",Q:"musafir",J:"mhaji",K:"mnikah",P:"mshiyam",E:"mitikaf"};
+const BANNER={M:`<section class="banner" id="muqaddimah"><p class="ar">مقدمة صحيح مسلم</p><h2>MUQADDIMAH</h2><p>Pengantar Imam Muslim rahimahullah dan enam bab pembuka</p></section>`,I:`<section class="banner" id="kitabul-iman"><p class="ar">كتاب الإيمان</p><h2>KITABUL IMAN</h2><p>Bab 1 sampai Bab 96 · Hadis 1 - (8) sampai 380 - (222)</p></section>`,T:`<section class="banner" id="kitab-thaharah"><p class="ar">كتاب الطهارة</p><h2>KITAB THAHARAH</h2><p>Bab 1 sampai Bab 34 · Hadis 1 - (223) sampai 111 - (292)</p></section>`,H:`<section class="banner" id="kitab-haidh"><p class="ar">كتاب الحيض</p><h2>KITAB AL-HAIDH</h2><p>Bab 1 sampai Bab 33 · Hadis 1 - (293) sampai 126 - (376)</p></section>`,S:`<section class="banner" id="kitab-shalat"><p class="ar">كتاب الصلاة</p><h2>KITAB ASH-SHALAT</h2><p>Bab 1 sampai Bab 52 · Hadis 1 - (377) sampai 285 - (519)</p></section>`,A:`<section class="banner" id="kitab-masajid"><p class="ar">كتاب المساجد ومواضع الصلاة</p><h2>KITAB MASJID DAN TEMPAT-TEMPAT SALAT</h2><p>Bab 1–55 · Hadis 1–316 · Abdul Baqi 520–684</p></section>`,Q:`<section class="banner" id="kitab-musafir"><p class="ar">كتاب صلاة المسافرين وقصرها</p><h2>KITAB SHALAT MUSAFIR DAN QASHARNYA</h2><p>57 bab · 312 nomor internal.</p><p class="notice">Bab 32 di sumber tampil sebagai judul tanpa riwayat tersendiri. Label 794 juga muncul pada nomor internal 241, yang isi dan syarahnya termasuk rangkaian hadits 795. Pada nomor internal 275–279, teks Shamela mencetak label 722 sementara Al-Minhaj memberi tanda [822]; keduanya dicatat sesuai sumber. Seluruh bab sudah dimasukkan. Label matan 722 pada nomor internal 275–279 berbeda dari tanda Al-Minhaj [822] dan dipertahankan sesuai sumber.</p></section>`,P:`<section class="banner" id="kitab-shiyam-mukhtashar"><p class="ar">كتاب الصيام</p><h2>KITAB PUASA</h2><p>Mukhtashar Shahih Muslim, Al-Mundziri (tahqiq Al-Albani) · 51 bab · Hadis 571–630</p></section>`,E:`<section class="banner" id="kitab-itikaf-mukhtashar"><p class="ar">كتاب الاعتكاف</p><h2>KITAB I'TIKAF</h2><p>Mukhtashar Shahih Muslim, Al-Mundziri (tahqiq Al-Albani) · 9 bab · Hadis 631–638</p></section>`,J:`<section class="banner" id="kitab-haji-mukhtashar"><p class="ar">كتاب الحج</p><h2>KITAB HAJI</h2><p>Mukhtashar Shahih Muslim, Al-Mundziri (tahqiq Al-Albani) · 113 bab · Hadis 639–793</p></section>`,K:`<section class="banner" id="kitab-nikah-mukhtashar"><p class="ar">كتاب النكاح</p><h2>KITAB NIKAH</h2><p>Mukhtashar Shahih Muslim, Al-Mundziri (tahqiq Al-Albani) · 39 bab · Hadis 794–847</p></section>`};
 function uid(k){if(!ids[k]){ids[k]=1;return k}ids[k]++;return k+"-"+ids[k]}
 function arBlock(r){
   if(r.img)return (r.t!=="b"?'<div class="zh">Ketuk gambar untuk memperbesar</div>':"")+r.img.map(([n,w,h])=>`<img data-n="${esc(n)}" width="${w}" height="${h}" alt="Matan Arab">`).join("");
@@ -253,7 +261,7 @@ function arBlock(r){
 function render(){
   const H={M:`<section class="book" id="buku-muslim"><p class="ar">صحيح مسلم</p><h2>SHAHIH MUSLIM</h2><p>Al-Imam Muslim bin Al-Hajjaj · tahqiq Muhammad Fu'ad Abdul Baqi · faidah dari Al-Minhaj An-Nawawi</p></section>`,X:`<section class="book" id="buku-mukhtashar"><p class="ar">مختصر صحيح مسلم</p><h2>MUKHTASHAR SHAHIH MUSLIM</h2><p>Al-Hafizh Al-Mundziri · tahqiq Syaikh Al-Albani · kitab ringkasan tersendiri dengan penomoran hadis sendiri (bukan nomor Shahih Muslim)</p></section>`};let h="",sec="",bab=null,bk="M";
   D.forEach((r,i)=>{
-    const nb="JK".includes(r.s)?"X":"M";if(nb!==bk){H[bk]+=h;h="";bk=nb}
+    const nb="PEJK".includes(r.s)?"X":"M";if(nb!==bk){H[bk]+=h;h="";bk=nb}
     if(r.s!==sec){sec=r.s;
       h+=BANNER[sec]||"";}
     if(r.t==="b"){
@@ -268,15 +276,15 @@ function render(){
     }
     if(r.t==="h"){
       id=r.n?uid(PFX[r.s]+"-"+r.n):uid("r"+i);
-      if(r.m&&!"JK".includes(r.s)&&!ids["ab"+r.m]){ids["ab"+r.m]=id}
+      if(r.m&&!"PEJK".includes(r.s)&&!ids["ab"+r.m]){ids["ab"+r.m]=id}
       if(bab&&r.n){const n=+r.n;bab.from=bab.from??n;bab.to=n}
-      hd=`<div class="hd">${r.n?`Hadis No. ${esc(r.n)}`:"Riwayat lanjutan"}${"JK".includes(r.s)?`<span class="ch">Mukhtashar${r.m?` · Shahih Muslim No. Abdul Baqi: (${esc(r.m)})`:""}</span>`:(r.m?`<span class="ch">No. Abdul Baqi: (${esc(r.m)})</span>`:"")}${r.n?`<a href="#${id}" aria-label="Tautan hadis">#</a>`:""}</div>`;
+      hd=`<div class="hd">${r.n?`Hadis No. ${esc(r.n)}`:"Riwayat lanjutan"}${"PEJK".includes(r.s)?`<span class="ch">Mukhtashar${r.m?` · Shahih Muslim No. Abdul Baqi: (${esc(r.m)})`:""}</span>`:(r.m?`<span class="ch">No. Abdul Baqi: (${esc(r.m)})</span>`:"")}${r.n?`<a href="#${id}" aria-label="Tautan hadis">#</a>`:""}</div>`;
     } else id=uid("r"+i);
     r.anchor=id;
     h+=`<article class="it" id="${id}">${hd}<div class="arb">${arBlock(r)}</div>`+
        (r.id&&r.id.length?`<div class="lb">TERJEMAH</div><div class="tr">${r.id.map(p=>`<p>${esc(p)}</p>`).join("")}</div>`:"")+
        (r.tq&&r.tq.length?`<div class="lb">CATATAN AL-ALBANI</div><ul class="fa">${r.tq.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:"")+
-       (r.fa&&r.fa.length?`<div class="lb">${r.s==="K"?"SYARAH AL-MINHAJ (AN-NAWAWI)":"FAIDAH DARI AL-MINHAJ (AN-NAWAWI)"}</div><ul class="fa">${r.fa.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:"")+
+       (r.fa&&r.fa.length?`<div class="lb">${"PEK".includes(r.s)?"SYARAH AL-MINHAJ (AN-NAWAWI)":"FAIDAH DARI AL-MINHAJ (AN-NAWAWI)"}</div><ul class="fa">${r.fa.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:"")+
        (r.ref?`<div class="ref">${esc(r.ref)}</div>`:"")+`<div class="rtinline"><button type="button" data-readtool="bookmark" data-target="${id}">＋ Penanda</button><button type="button" data-readtool="note" data-target="${id}">＋ Catatan</button></div></article>`;
   });
   H[bk]+=h;
@@ -290,7 +298,7 @@ function refreshImgs(){document.querySelectorAll(".arb img:not([src])").forEach(
 function tocHtml(s){
   return babInfo[s].map(b=>`<a href="#${b.id}"><b>${esc(b.r.no||"–")}</b><span>${esc(b.r.ti)}${b.from!=null?`<small>Hadis ${b.from}${b.to!==b.from?"–"+b.to:""}</small>`:""}</span></a>`).join("");
 }
-function showToc(s){$("#toc").innerHTML=tocHtml(s);$("#tM")?.classList.toggle("on",s==="M");$("#tI")?.classList.toggle("on",s==="I");$("#tT")?.classList.toggle("on",s==="T");$("#tH")?.classList.toggle("on",s==="H");$("#tS")?.classList.toggle("on",s==="S");$("#tQ")?.classList.toggle("on",s==="Q");$("#tJ")?.classList.toggle("on",s==="J");$("#tK")?.classList.toggle("on",s==="K")}
+function showToc(s){$("#toc").innerHTML=tocHtml(s);$("#tM")?.classList.toggle("on",s==="M");$("#tI")?.classList.toggle("on",s==="I");$("#tT")?.classList.toggle("on",s==="T");$("#tH")?.classList.toggle("on",s==="H");$("#tS")?.classList.toggle("on",s==="S");$("#tQ")?.classList.toggle("on",s==="Q");$("#tP")?.classList.toggle("on",s==="P");$("#tE")?.classList.toggle("on",s==="E");$("#tJ")?.classList.toggle("on",s==="J");$("#tK")?.classList.toggle("on",s==="K")}
 function msg(t){$("#msg").textContent=t;if(t)setTimeout(()=>{if($("#msg").textContent===t)$("#msg").textContent=""},4000)}
 function setBook(b){$("#content").hidden=b!=="M";$("#contentX").hidden=b!=="X";const bt=$("#bookTag");if(bt){bt.classList.toggle("x",b==="X");bt.innerHTML="Sedang dibuka: <b>"+(b==="X"?"Mukhtashar Shahih Muslim (Al-Mundziri)":"Shahih Muslim")+"</b>"}const br=$("#brand");if(br)br.innerHTML=b==="X"?"<span>مختصر صحيح مسلم</span>Mukhtashar":"<span>صحيح مسلم</span>Shahih Muslim"}
 function go(id,push=true){
@@ -306,14 +314,14 @@ function closeAll(){document.querySelectorAll(".ov").forEach(o=>o.classList.remo
 $("#jf").addEventListener("submit",e=>{
   e.preventDefault();const v=$("#num").value.trim().replace(/[^0-9]/g,"");if(!v){msg("Isi nomornya dulu.");return}
   const sc=$("#scope").value;let id="";
-  const MP={iman:"iman",muq:"muqaddimah",thaharah:"thaharah",haidh:"haidh",shalat:"shalat",masajid:"masajid",musafir:"musafir",mhaji:"mhaji",mnikah:"mnikah"};if(sc==="ab")id=ids["ab"+v]||"";else if(sc.startsWith("bab-"))id="bab-"+MP[sc.slice(4)]+"-"+v;else id=MP[sc]+"-"+v;
-  if(!id||!document.getElementById(id)){msg(sc==="shalat"?"Kitab Ash-Shalat berisi hadis 1–285.":sc==="bab-shalat"?"Kitab Ash-Shalat berisi Bab 1–52.":sc==="masajid"?"Kitab Masjid memuat hadis 1–316.":sc==="bab-masajid"?"Kitab Masjid memuat Bab 1–55.":sc==="musafir"?"Kitab Shalat Musafir memuat hadis 1–312.":sc==="bab-musafir"?"Kitab Shalat Musafir memuat Bab 1–57.":sc==="mnikah"?"Mukhtashar Kitab Nikah berisi hadis 794–847.":sc==="bab-mnikah"?"Mukhtashar Kitab Nikah berisi Bab 1–39.":sc==="mhaji"?"Mukhtashar Kitab Haji berisi hadis 639–793.":sc==="bab-mhaji"?"Mukhtashar Kitab Haji berisi Bab 1–113.":sc==="haidh"?"Kitab Al-Haidh berisi hadis 1–126.":sc==="bab-haidh"?"Kitab Al-Haidh berisi Bab 1–33.":sc==="thaharah"?"Kitab Thaharah berisi hadis 1–111.":sc==="bab-thaharah"?"Kitab Thaharah berisi Bab 1–34.":sc==="iman"?"Kitabul Iman berisi hadis 1–380.":sc==="muq"?"Muqaddimah memuat hadis bernomor 1–7.":sc.startsWith("bab-iman")?"Kitabul Iman berisi Bab 1–96.":sc==="bab-muq"?"Muqaddimah: Bab 1–6 (0 = Pengantar).":"Nomor Abdul Baqi yang tersedia: 1–519.");return}
+  const MP={iman:"iman",muq:"muqaddimah",thaharah:"thaharah",haidh:"haidh",shalat:"shalat",masajid:"masajid",musafir:"musafir",mhaji:"mhaji",mnikah:"mnikah",mshiyam:"mshiyam",mitikaf:"mitikaf"};if(sc==="ab")id=ids["ab"+v]||"";else if(sc.startsWith("bab-"))id="bab-"+MP[sc.slice(4)]+"-"+v;else id=MP[sc]+"-"+v;
+  if(!id||!document.getElementById(id)){msg(sc==="shalat"?"Kitab Ash-Shalat berisi hadis 1–285.":sc==="bab-shalat"?"Kitab Ash-Shalat berisi Bab 1–52.":sc==="masajid"?"Kitab Masjid memuat hadis 1–316.":sc==="bab-masajid"?"Kitab Masjid memuat Bab 1–55.":sc==="musafir"?"Kitab Shalat Musafir memuat hadis 1–312.":sc==="bab-musafir"?"Kitab Shalat Musafir memuat Bab 1–57.":sc==="mnikah"?"Mukhtashar Kitab Nikah berisi hadis 794–847.":sc==="bab-mnikah"?"Mukhtashar Kitab Nikah berisi Bab 1–39.":sc==="mshiyam"?"Mukhtashar Kitab Puasa berisi hadis 571–630.":sc==="bab-mshiyam"?"Mukhtashar Kitab Puasa berisi Bab 1–51.":sc==="mitikaf"?"Mukhtashar Kitab I'tikaf berisi hadis 631–638.":sc==="bab-mitikaf"?"Mukhtashar Kitab I'tikaf berisi Bab 1–9.":sc==="mhaji"?"Mukhtashar Kitab Haji berisi hadis 639–793.":sc==="bab-mhaji"?"Mukhtashar Kitab Haji berisi Bab 1–113.":sc==="haidh"?"Kitab Al-Haidh berisi hadis 1–126.":sc==="bab-haidh"?"Kitab Al-Haidh berisi Bab 1–33.":sc==="thaharah"?"Kitab Thaharah berisi hadis 1–111.":sc==="bab-thaharah"?"Kitab Thaharah berisi Bab 1–34.":sc==="iman"?"Kitabul Iman berisi hadis 1–380.":sc==="muq"?"Muqaddimah memuat hadis bernomor 1–7.":sc.startsWith("bab-iman")?"Kitabul Iman berisi Bab 1–96.":sc==="bab-muq"?"Muqaddimah: Bab 1–6 (0 = Pengantar).":"Nomor Abdul Baqi yang tersedia: 1–519.");return}
   go(id);$("#num").blur();
 });
 $("#scope").addEventListener("change",()=>{$("#num").placeholder=$("#scope").value.startsWith("bab")?"Nomor bab, mis. 21":"Nomor, mis. 52"});
 $("#tocBtn").onclick=()=>$("#tocOv").classList.add("on");
 $("#srBtn").onclick=()=>{$("#srOv").classList.add("on");setTimeout(()=>$("#sq").focus(),50)};
-($("#tM")||{}).onclick=()=>showToc("M");($("#tI")||{}).onclick=()=>showToc("I");($("#tT")||{}).onclick=()=>showToc("T");($("#tH")||{}).onclick=()=>showToc("H");($("#tS")||{}).onclick=()=>showToc("S");($("#tA")||{}).onclick=()=>showToc("A");($("#tQ")||{}).onclick=()=>showToc("Q");($("#tJ")||{}).onclick=()=>showToc("J");($("#tK")||{}).onclick=()=>showToc("K");
+($("#tM")||{}).onclick=()=>showToc("M");($("#tI")||{}).onclick=()=>showToc("I");($("#tT")||{}).onclick=()=>showToc("T");($("#tH")||{}).onclick=()=>showToc("H");($("#tS")||{}).onclick=()=>showToc("S");($("#tA")||{}).onclick=()=>showToc("A");($("#tQ")||{}).onclick=()=>showToc("Q");($("#tP")||{}).onclick=()=>showToc("P");($("#tE")||{}).onclick=()=>showToc("E");($("#tJ")||{}).onclick=()=>showToc("J");($("#tK")||{}).onclick=()=>showToc("K");
 document.querySelectorAll(".ov").forEach(o=>o.addEventListener("click",e=>{if(e.target===o||e.target.hasAttribute("data-close"))closeAll()}));
 $("#toc").addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;e.preventDefault();closeAll();go(a.getAttribute("href").slice(1))});
 
@@ -358,9 +366,9 @@ function search(){
   if(!out.length){box.innerHTML='<div class="em">Tidak ada hasil.</div>';return}
   box.innerHTML=`<div class="em">${out.length>=80?"80 hasil pertama":out.length+" hasil"}</div>`+out.map(([x,p,src])=>{
     const r=x.r,s=Math.max(0,p-60),sn=src.slice(s,p+q.length+80);
-    const lab=r.t==="h"?(r.n?`${"JK".includes(r.s)?"Mukhtashar ":""}Hadis ${r.n}`:`Riwayat lanjutan (${r.m})`):"Pembahasan";
+    const lab=r.t==="h"?(r.n?`${"PEJK".includes(r.s)?"Mukhtashar ":""}Hadis ${r.n}`:`Riwayat lanjutan (${r.m})`):"Pembahasan";
     const hl=esc(sn).replace(new RegExp(esc(src===x.a?qa:q).replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"g"),m=>`<mark>${m}</mark>`);
-    return `<a href="#${r.anchor}"><b>${lab}</b> · ${"JK".includes(r.s)?"Mukhtashar Al-Mundziri":"Shahih Muslim"} · ${secName[r.s]}<br>${s?"…":""}${hl}…</a>`}).join("");
+    return `<a href="#${r.anchor}"><b>${lab}</b> · ${"PEJK".includes(r.s)?"Mukhtashar Al-Mundziri":"Shahih Muslim"} · ${secName[r.s]}<br>${s?"…":""}${hl}…</a>`}).join("");
 }
 $("#sres").addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;e.preventDefault();closeAll();go(a.getAttribute("href").slice(1))});
 function fromHash(){const h=decodeURIComponent(location.hash.slice(1));if(h&&h!=="awal")go(h,false)}
@@ -371,6 +379,8 @@ async function boot(){
     else{const r=await fetch("data.json");D=await r.json()}
   }catch(e){$("#load").textContent="Gagal memuat isi: "+e.message;return}
   render();buildIdx();
+  if(!document.getElementById("kitab-shiyam-mukhtashar")){document.querySelectorAll('a.door[href="#kitab-shiyam-mukhtashar"],#tP,#scope option[value="mshiyam"],#scope option[value="bab-mshiyam"]').forEach(e=>e.remove())}
+  if(!document.getElementById("kitab-itikaf-mukhtashar")){document.querySelectorAll('a.door[href="#kitab-itikaf-mukhtashar"],#tE,#scope option[value="mitikaf"],#scope option[value="bab-mitikaf"]').forEach(e=>e.remove())}
   if(!document.getElementById("kitab-nikah-mukhtashar")){document.querySelectorAll('a.door[href="#kitab-nikah-mukhtashar"],#tK,#scope option[value="mnikah"],#scope option[value="bab-mnikah"]').forEach(e=>e.remove())}
   if(!document.getElementById("kitab-shalat")){document.querySelectorAll('a.door[href="#kitab-shalat"],#tS,#scope option[value="shalat"],#scope option[value="bab-shalat"]').forEach(e=>e.remove());const cv=document.querySelector(".cover p:not(.ar)");if(cv)cv.textContent=cv.textContent.replace(", Kitab Al-Haidh, dan Kitab Ash-Shalat lengkap"," dan Kitab Al-Haidh lengkap")}
   if(!document.getElementById("kitab-masajid"))document.querySelectorAll('a.door[href="#kitab-masajid"],#tA,#scope option[value="masajid"],#scope option[value="bab-masajid"]').forEach(e=>e.remove());
